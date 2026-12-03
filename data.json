@@ -3021,6 +3021,21 @@
                 "channel_id": "UC8LeXCWOalN8SxlrPcG-PaQ",
                 "videos": [
                     {
+                        "video_id": "x_x_mFskzm0",
+                        "title": "¿Quién revisa el código que escribe la IA?",
+                        "thumbnail": "https://i1.ytimg.com/vi/x_x_mFskzm0/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "fRIAg0gjXOA",
+                        "title": "Filtrado el código fuente de Portal 2",
+                        "thumbnail": "https://i3.ytimg.com/vi/fRIAg0gjXOA/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "i_tgSWSxgBs",
+                        "title": "¡GTA 6 en PC ya es jugable!",
+                        "thumbnail": "https://i2.ytimg.com/vi/i_tgSWSxgBs/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "GXpm9qKXmRs",
                         "title": "Una IA encontró un error en la criptografía del futuro",
                         "thumbnail": "https://i4.ytimg.com/vi/GXpm9qKXmRs/hqdefault.jpg"
@@ -5010,6 +5025,11 @@
             "MoureDev": {
                 "channel_id": "UCxPD7bsocoAMq8Dj18kmGyQ",
                 "videos": [
+                    {
+                        "video_id": "oqXhvgc8e58",
+                        "title": "Deja de hacer clones de apps",
+                        "thumbnail": "https://i4.ytimg.com/vi/oqXhvgc8e58/hqdefault.jpg"
+                    },
                     {
                         "video_id": "PalDqvYCV7Y",
                         "title": "OpenAI y Anthropic en apuros: La verdad sobre sus nuevos modelos",
