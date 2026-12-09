@@ -3026,6 +3026,31 @@
                 "channel_id": "UC8LeXCWOalN8SxlrPcG-PaQ",
                 "videos": [
                     {
+                        "video_id": "Cqisq1uQvv0",
+                        "title": "Le pedí a una IA que me investigara y encontró esto",
+                        "thumbnail": "https://i4.ytimg.com/vi/Cqisq1uQvv0/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "_i4xF9gyUWM",
+                        "title": "¡AWS va a por Vercel y Supabase! Han sacado una nueva versión de Amplify y te da gratis:\n\n→ 25 apps",
+                        "thumbnail": "https://i4.ytimg.com/vi/_i4xF9gyUWM/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "XFnkoQScOfA",
+                        "title": "AWS acaba de hacer algo que nadie esperaba",
+                        "thumbnail": "https://i1.ytimg.com/vi/XFnkoQScOfA/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "N1U1Sut7KTw",
+                        "title": "¿La IA acaba de romper la seguridad de Internet?",
+                        "thumbnail": "https://i3.ytimg.com/vi/N1U1Sut7KTw/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "YYQBm_MkNAU",
+                        "title": "OpenAI y Anthropic avisan de problemas en la criptografía actual",
+                        "thumbnail": "https://i2.ytimg.com/vi/YYQBm_MkNAU/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "PGE1m3B6QPA",
                         "title": "LARAVEL se pasa a RUST y GO. ¿Qué está pasando?",
                         "thumbnail": "https://i1.ytimg.com/vi/PGE1m3B6QPA/hqdefault.jpg"
@@ -5081,6 +5106,16 @@
                 "channel_id": "UCxPD7bsocoAMq8Dj18kmGyQ",
                 "videos": [
                     {
+                        "video_id": "n2r1cMEFRrc",
+                        "title": "¿Los lenguajes de programación van a desaparecer?",
+                        "thumbnail": "https://i3.ytimg.com/vi/n2r1cMEFRrc/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "0hsbPBLgMKQ",
+                        "title": "Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex",
+                        "thumbnail": "https://i1.ytimg.com/vi/0hsbPBLgMKQ/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "KWIhff3_Rkw",
                         "title": "¿Estamos en peligro? La IA y el ataque a la seguridad de internet",
                         "thumbnail": "https://i4.ytimg.com/vi/KWIhff3_Rkw/hqdefault.jpg"
@@ -6090,6 +6125,11 @@
             "3Blue1Brown": {
                 "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
                 "videos": [
+                    {
+                        "video_id": "tJM1wvycAXg",
+                        "title": "The music of 3blue1brown",
+                        "thumbnail": "https://i1.ytimg.com/vi/tJM1wvycAXg/hqdefault.jpg"
+                    },
                     {
                         "video_id": "jDa0PE8k-5o",
                         "title": "The three fruits puzzle",
