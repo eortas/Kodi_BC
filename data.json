@@ -3026,6 +3026,16 @@
                 "channel_id": "UC8LeXCWOalN8SxlrPcG-PaQ",
                 "videos": [
                     {
+                        "video_id": "0KrZ3I_rN0A",
+                        "title": "Crea agentes de IA desde cero con TypeScript",
+                        "thumbnail": "https://i1.ytimg.com/vi/0KrZ3I_rN0A/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "OYqP7NSzPkA",
+                        "title": "Aviso: crear subagentes con roles especializados y predefinidos es una mala práctica si usas modelos",
+                        "thumbnail": "https://i4.ytimg.com/vi/OYqP7NSzPkA/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "2SoiC4hFZZg",
                         "title": "¡Laravel da el salto a Rust y Go! 🤯\n\nDespués de 15 años ligado a PHP, el popular framework se expan",
                         "thumbnail": "https://i3.ytimg.com/vi/2SoiC4hFZZg/hqdefault.jpg"
@@ -5121,6 +5131,11 @@
                 "channel_id": "UCxPD7bsocoAMq8Dj18kmGyQ",
                 "videos": [
                     {
+                        "video_id": "NGr0p23LfWo",
+                        "title": "No te faltan neuronas... Te falta práctica",
+                        "thumbnail": "https://i3.ytimg.com/vi/NGr0p23LfWo/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "n2r1cMEFRrc",
                         "title": "¿Los lenguajes de programación van a desaparecer?",
                         "thumbnail": "https://i3.ytimg.com/vi/n2r1cMEFRrc/hqdefault.jpg"
@@ -6140,6 +6155,11 @@
             "3Blue1Brown": {
                 "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
                 "videos": [
+                    {
+                        "video_id": "FRxrnyYaNuc",
+                        "title": "16 ants on a circle",
+                        "thumbnail": "https://i3.ytimg.com/vi/FRxrnyYaNuc/hqdefault.jpg"
+                    },
                     {
                         "video_id": "PjoqI7yKpec",
                         "title": "Unfathomable intricacy arising from simple expressions",
