@@ -3026,6 +3026,11 @@
                 "channel_id": "UC8LeXCWOalN8SxlrPcG-PaQ",
                 "videos": [
                     {
+                        "video_id": "TO0_zpHrlxA",
+                        "title": "¿Sabías que los modelos de Claude te pueden sabotear?\n\nSe niegan a hacer cierto trabajo: por ejemplo",
+                        "thumbnail": "https://i1.ytimg.com/vi/TO0_zpHrlxA/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "0KrZ3I_rN0A",
                         "title": "Crea agentes de IA desde cero con TypeScript",
                         "thumbnail": "https://i1.ytimg.com/vi/0KrZ3I_rN0A/hqdefault.jpg"
