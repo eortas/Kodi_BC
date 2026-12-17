@@ -3026,6 +3026,16 @@
                 "channel_id": "UC8LeXCWOalN8SxlrPcG-PaQ",
                 "videos": [
                     {
+                        "video_id": "QlDx8JtlNWM",
+                        "title": "Este vídeo mete miedo al miedo.\n\nUn programador pidió a Skydive de OpenAI que clonase Apple Notes us",
+                        "thumbnail": "https://i2.ytimg.com/vi/QlDx8JtlNWM/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "5GQjVK2wR_I",
+                        "title": "El futuro de la IA está en buenas manos",
+                        "thumbnail": "https://i2.ytimg.com/vi/5GQjVK2wR_I/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "G08EfRjMtC4",
                         "title": "El terrible delito de Alva Majo",
                         "thumbnail": "https://i4.ytimg.com/vi/G08EfRjMtC4/hqdefault.jpg"
@@ -5161,6 +5171,16 @@
                 "channel_id": "UCxPD7bsocoAMq8Dj18kmGyQ",
                 "videos": [
                     {
+                        "video_id": "b4vvqyKKX4w",
+                        "title": "Claude Code: 10 trucos para programar mejor",
+                        "thumbnail": "https://i3.ytimg.com/vi/b4vvqyKKX4w/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "aZ4NuwznCGg",
+                        "title": "La ciberseguridad tiene más futuro que nunca con la IA",
+                        "thumbnail": "https://i2.ytimg.com/vi/aZ4NuwznCGg/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "yzara1wu-f0",
                         "title": "¿Delegas todo en la IA? Cuidado con esto",
                         "thumbnail": "https://i2.ytimg.com/vi/yzara1wu-f0/hqdefault.jpg"
@@ -6195,6 +6215,11 @@
             "3Blue1Brown": {
                 "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
                 "videos": [
+                    {
+                        "video_id": "j2OwxOGwadU",
+                        "title": "This solution defies* expectations",
+                        "thumbnail": "https://i3.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg"
+                    },
                     {
                         "video_id": "FRxrnyYaNuc",
                         "title": "16 ants on a circle",
