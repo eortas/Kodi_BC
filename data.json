@@ -3026,6 +3026,21 @@
                 "channel_id": "UC8LeXCWOalN8SxlrPcG-PaQ",
                 "videos": [
                     {
+                        "video_id": "uS6aX5Pxxrs",
+                        "title": "El desastre de IBM: hackean Terraform Cloud y cae 5 días",
+                        "thumbnail": "https://i2.ytimg.com/vi/uS6aX5Pxxrs/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "AHDoM6KTTio",
+                        "title": "¿Funado por programar con IA?\n\nAlva Majo ha contado que utilizó Claude Code para desarrollar su últi",
+                        "thumbnail": "https://i2.ytimg.com/vi/AHDoM6KTTio/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "Zdf4kFHT_PA",
+                        "title": "Han vuelto a filtrar mis datos",
+                        "thumbnail": "https://i3.ytimg.com/vi/Zdf4kFHT_PA/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "QlDx8JtlNWM",
                         "title": "Este vídeo mete miedo al miedo.\n\nUn programador pidió a Skydive de OpenAI que clonase Apple Notes us",
                         "thumbnail": "https://i2.ytimg.com/vi/QlDx8JtlNWM/hqdefault.jpg"
@@ -6505,6 +6520,11 @@
             "Sentdex": {
                 "channel_id": "UCfzlCWGWYyIQ0aLC5w48gBQ",
                 "videos": [
+                    {
+                        "video_id": "jkMAv5hM0JA",
+                        "title": "What a month in AI!",
+                        "thumbnail": "https://i3.ytimg.com/vi/jkMAv5hM0JA/hqdefault.jpg"
+                    },
                     {
                         "video_id": "DIernxr0JQQ",
                         "title": "Cleaning the house with LLMs (llm2real)",
