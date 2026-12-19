@@ -3026,6 +3026,16 @@
                 "channel_id": "UC8LeXCWOalN8SxlrPcG-PaQ",
                 "videos": [
                     {
+                        "video_id": "NFd6u10Ez50",
+                        "title": "TypeScript no debería ser tan rápido",
+                        "thumbnail": "https://i3.ytimg.com/vi/NFd6u10Ez50/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "NwxJMG6nn8I",
+                        "title": "El peligro real del Prompt Injection en Agentes de IA",
+                        "thumbnail": "https://i3.ytimg.com/vi/NwxJMG6nn8I/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "uS6aX5Pxxrs",
                         "title": "El desastre de IBM: hackean Terraform Cloud y cae 5 días",
                         "thumbnail": "https://i2.ytimg.com/vi/uS6aX5Pxxrs/hqdefault.jpg"
@@ -5185,6 +5195,11 @@
             "MoureDev": {
                 "channel_id": "UCxPD7bsocoAMq8Dj18kmGyQ",
                 "videos": [
+                    {
+                        "video_id": "ums8dGrwNew",
+                        "title": "El lenguaje de programación del futuro",
+                        "thumbnail": "https://i2.ytimg.com/vi/ums8dGrwNew/hqdefault.jpg"
+                    },
                     {
                         "video_id": "b4vvqyKKX4w",
                         "title": "Claude Code: 10 trucos para programar mejor",
