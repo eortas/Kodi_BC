@@ -3026,6 +3026,16 @@
                 "channel_id": "UC8LeXCWOalN8SxlrPcG-PaQ",
                 "videos": [
                     {
+                        "video_id": "0cEWUld-zhg",
+                        "title": "Anthropic va a nerfear Claude para todos... menos para ellos.\n\nVan a limitar su capacidad para inves",
+                        "thumbnail": "https://i1.ytimg.com/vi/0cEWUld-zhg/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "6LlnlY19ny8",
+                        "title": "Claude Code se ha creado una cuenta él solo",
+                        "thumbnail": "https://i3.ytimg.com/vi/6LlnlY19ny8/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "NFd6u10Ez50",
                         "title": "TypeScript no debería ser tan rápido",
                         "thumbnail": "https://i3.ytimg.com/vi/NFd6u10Ez50/hqdefault.jpg"
@@ -6535,6 +6545,11 @@
             "Sentdex": {
                 "channel_id": "UCfzlCWGWYyIQ0aLC5w48gBQ",
                 "videos": [
+                    {
+                        "video_id": "l_d4oNpXy7I",
+                        "title": "Anthropic Massively Broadens Claude's AI Research Blocks",
+                        "thumbnail": "https://i1.ytimg.com/vi/l_d4oNpXy7I/hqdefault.jpg"
+                    },
                     {
                         "video_id": "jkMAv5hM0JA",
                         "title": "What a month in AI!",
