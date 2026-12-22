@@ -3026,6 +3026,11 @@
                 "channel_id": "UC8LeXCWOalN8SxlrPcG-PaQ",
                 "videos": [
                     {
+                        "video_id": "k2YUvrvLItk",
+                        "title": "¡Nuevo lenguaje de programación: Rattle! 🐍\n\nEs de Anthropic, los creadores de Claude.\n\nCada función",
+                        "thumbnail": "https://i4.ytimg.com/vi/k2YUvrvLItk/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "tQT2NSGckb0",
                         "title": "Ola de ciberataques + nuevo lenguaje de programación + Anthropic nerfea Opus + la IA puede espiarte",
                         "thumbnail": "https://i1.ytimg.com/vi/tQT2NSGckb0/hqdefault.jpg"
@@ -5210,6 +5215,16 @@
             "MoureDev": {
                 "channel_id": "UCxPD7bsocoAMq8Dj18kmGyQ",
                 "videos": [
+                    {
+                        "video_id": "9yi9JnnXxto",
+                        "title": "¿Has perdido la ilusión por la programación? Este directo es para ti",
+                        "thumbnail": "https://i2.ytimg.com/vi/9yi9JnnXxto/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "jGsuqYWLcAY",
+                        "title": "La pandemia del impostor",
+                        "thumbnail": "https://i3.ytimg.com/vi/jGsuqYWLcAY/hqdefault.jpg"
+                    },
                     {
                         "video_id": "ums8dGrwNew",
                         "title": "El lenguaje de programación del futuro",
