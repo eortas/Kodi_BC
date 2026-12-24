@@ -3026,6 +3026,21 @@
                 "channel_id": "UC8LeXCWOalN8SxlrPcG-PaQ",
                 "videos": [
                     {
+                        "video_id": "1hGUB4SjSA0",
+                        "title": "Ante las brechas y vulnerabilidades que están asolando España y otros paises... \n\nLlega la solución",
+                        "thumbnail": "https://i2.ytimg.com/vi/1hGUB4SjSA0/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "2Ny67SAw7JA",
+                        "title": "He creado una película interactiva con GPT-6.3-Astra y Muse Video 2",
+                        "thumbnail": "https://i3.ytimg.com/vi/2Ny67SAw7JA/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "3WUUP6vLi9A",
+                        "title": "Anthropic creó su propio lenguaje de programación.",
+                        "thumbnail": "https://i4.ytimg.com/vi/3WUUP6vLi9A/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "NIF_Wiexz4c",
                         "title": "¡Nuevo modelo Opus de Anthropic! Regalazo de Navidad...\n\nY mira lo que es capaz de hacer: esto NO es",
                         "thumbnail": "https://i3.ytimg.com/vi/NIF_Wiexz4c/hqdefault.jpg"
@@ -5230,6 +5245,11 @@
             "MoureDev": {
                 "channel_id": "UCxPD7bsocoAMq8Dj18kmGyQ",
                 "videos": [
+                    {
+                        "video_id": "cIV1KOvDpL8",
+                        "title": "No te fíes de Claude Code cuando dice que ha terminado",
+                        "thumbnail": "https://i4.ytimg.com/vi/cIV1KOvDpL8/hqdefault.jpg"
+                    },
                     {
                         "video_id": "03DsuW_Ucek",
                         "title": "La ola de hackeos: ¿culpa de la IA o de las empresas?",
