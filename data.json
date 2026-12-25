@@ -3026,6 +3026,21 @@
                 "channel_id": "UC8LeXCWOalN8SxlrPcG-PaQ",
                 "videos": [
                     {
+                        "video_id": "LJXDQSw6bw0",
+                        "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
+                        "thumbnail": "https://i1.ytimg.com/vi/LJXDQSw6bw0/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "3wDUXnPCETg",
+                        "title": "¡El Claude Code de los hackers!\n\nUn agente de IA de código abierto creado para encontrar vulnerabili",
+                        "thumbnail": "https://i4.ytimg.com/vi/3wDUXnPCETg/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "3oZgQfKyVsI",
+                        "title": "Anthropic limita a Claude (menos para ellos)",
+                        "thumbnail": "https://i4.ytimg.com/vi/3oZgQfKyVsI/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "1hGUB4SjSA0",
                         "title": "Ante las brechas y vulnerabilidades que están asolando España y otros paises... \n\nLlega la solución",
                         "thumbnail": "https://i2.ytimg.com/vi/1hGUB4SjSA0/hqdefault.jpg"
@@ -5245,6 +5260,11 @@
             "MoureDev": {
                 "channel_id": "UCxPD7bsocoAMq8Dj18kmGyQ",
                 "videos": [
+                    {
+                        "video_id": "WRi0vHm1BlM",
+                        "title": "Un SaaS en un fin de semana. ¿Y el lunes?",
+                        "thumbnail": "https://i4.ytimg.com/vi/WRi0vHm1BlM/hqdefault.jpg"
+                    },
                     {
                         "video_id": "cIV1KOvDpL8",
                         "title": "No te fíes de Claude Code cuando dice que ha terminado",
