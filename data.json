@@ -3026,6 +3026,21 @@
                 "channel_id": "UC8LeXCWOalN8SxlrPcG-PaQ",
                 "videos": [
                     {
+                        "video_id": "VFamaT0uaH8",
+                        "title": "¡Han hackeado a Google!",
+                        "thumbnail": "https://i3.ytimg.com/vi/VFamaT0uaH8/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "_yxRkmcomOk",
+                        "title": "Bun quiere sustituir a todas tus herramientas",
+                        "thumbnail": "https://i4.ytimg.com/vi/_yxRkmcomOk/hqdefault.jpg"
+                    },
+                    {
+                        "video_id": "VRpBVit33pI",
+                        "title": "🩸 Blood: el nuevo lenguaje de programación de los creadores de OpenCode.\n\nLleva una semana publicad",
+                        "thumbnail": "https://i3.ytimg.com/vi/VRpBVit33pI/hqdefault.jpg"
+                    },
+                    {
                         "video_id": "2El36Mm0i5I",
                         "title": "Claude te espía + React usará Rust + nuevo lenguaje: Blood + modelo abierto al nivel Opus 5.5",
                         "thumbnail": "https://i3.ytimg.com/vi/2El36Mm0i5I/hqdefault.jpg"
@@ -5265,6 +5280,11 @@
             "MoureDev": {
                 "channel_id": "UCxPD7bsocoAMq8Dj18kmGyQ",
                 "videos": [
+                    {
+                        "video_id": "RufVNkfHYsU",
+                        "title": "El creador de Claude Code tiene un consejo para programadores (y es polémico)",
+                        "thumbnail": "https://i3.ytimg.com/vi/RufVNkfHYsU/hqdefault.jpg"
+                    },
                     {
                         "video_id": "5ba9OUVMEF0",
                         "title": "Aprendo una herramienta de IA y ya voy tarde",
